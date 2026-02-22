@@ -4,7 +4,7 @@ This is the frontend for the Product Master List application, built with Vue 3 a
 
 ## 📖 Documentation
 
-For full project setup, prerequisites, and running instructions, please refer to the main [README](../README.md) in the root directory.
+For full project setup, prerequisites, and running instructions, please refer to the main [README](README_MAIN.md).
 
 ## 🛠️ Key Commands
 
@@ -12,3 +12,14 @@ For full project setup, prerequisites, and running instructions, please refer to
 - **Run Dev Server**: `npm run dev`
 - **Build for Production**: `npm run build`
 - **Lint Code**: `npm run lint` (if configured)
+
+## 🚀 Running the Application
+
+To set up and run the frontend independently:
+
+```bash
+npm install
+npm run dev
+```
+
+This will start the Vite development server at `http://localhost:5173`.
